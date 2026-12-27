@@ -12,9 +12,13 @@ A living family research archive preserving our Keng (龚) family’s confirmed 
 
 ## Website
 
-[龚氏寻根 | Keng Family Roots](https://kengcc.github.io/keng-family-roots/) — public GitHub Pages site.
+[龚氏寻根 | Keng Family Roots](https://roots.kengsengchoo.com/) — public GitHub Pages site.
 
 The site is a responsive static page deployed from `main` at `/(root)`. It also works locally by opening `index.html` in a browser.
+
+## Discoverability
+
+The canonical public address is `https://roots.kengsengchoo.com/`. The website has bilingual search context, structured WebSite/WebPage metadata, a sitemap and crawler instructions. Cloudflare Web Analytics can be enabled for the proxied hostname using automatic setup (no hardcoded tracking token). Search indexing and AI citations are not guaranteed.
 
 ## Structure
 
@@ -22,6 +26,7 @@ The site is a responsive static page deployed from `main` at `/(root)`. It also 
 - `references/README.md`: source register, evidence grades, unresolved discrepancies, and update instructions
 - `references/research-log.md`: dated searches, negative results, genealogy catalogs, contact details for the official Quanzhou 寻根 service, and unresolved evidence
 - `assets/shengshan-held-photo.webp`: original family-supplied photograph, formerly in 龚盛山’s possession (identities, date and location unknown)
+- `robots.txt` and `sitemap.xml`: crawler discovery and canonical page listing
 - `.nojekyll`: disables Jekyll processing
 - `.gitignore`: excludes a private local working folder
 
