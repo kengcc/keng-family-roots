@@ -1,6 +1,6 @@
 # 龚氏寻根 | Keng Family Roots
 
-A living family research archive preserving our Keng (龚) family’s confirmed Malaysian lineage, research sources, search history, and unresolved questions so future generations can continue tracing our roots toward Anxi (安溪), Fujian, China. English (US) is the default; Chinese names, place names, titles, inscriptions, and interview questions remain in Chinese for accuracy.
+A living family research archive preserving our Keng (龚) family’s confirmed Malaysian lineage, research sources, search history, and unresolved questions so future generations can continue tracing our roots toward Anxi (安溪), Fujian, China. English (US) is the default; Chinese names, place names, titles and inscriptions remain in Chinese for accuracy.
 
 **Confirmed family lineage (已确认世系):** 龚盛山 (first-generation immigrant to Malaysia) → Keng Ba Eng → 龚明金 → 龚自展. Confirmed by the family on December 27, 2026.
 
@@ -10,23 +10,17 @@ A living family research archive preserving our Keng (龚) family’s confirmed 
 
 **Unverified ancestral leads (待考证):** The ancestral branch before 龚盛山 is unknown. Guanqiao (官桥镇), Liaoyuan (燎原村/龚厝), Wulipu (五里埔), Shadi (沙堤), 龚廷凯 and 龚用昭 are research leads only. None of the historical references confirms the family’s descent.
 
-## View the site
+## Website
 
-Open `index.html` in any browser. It is a self-contained responsive static page, with no build tools, packages, server, or tracking.
+[龚氏寻根 | Keng Family Roots](https://kengcc.github.io/keng-family-roots/) — public GitHub Pages site.
 
-## GitHub Pages
-
-1. Create or use an empty repository named `keng-family-roots`.
-2. Upload the contents of this directory to its default branch (normally `main`), including the hidden `.nojekyll` file.
-3. Review the contents for family consent before widening repository visibility. GitHub Pages availability for private repos depends on your GitHub plan; a published Pages site may be publicly available even if its source repository is private.
-4. In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
-5. Once GitHub confirms deployment, the project site should appear at `https://kengcc.github.io/keng-family-roots/` (assuming the owner and repo name above).
+The site is a responsive static page deployed from `main` at `/(root)`. It also works locally by opening `index.html` in a browser.
 
 ## Structure
 
 - `index.html`: the public-ready research website
 - `references/README.md`: source register, evidence grades, unresolved discrepancies, and update instructions
-- `references/research-log.md`: dated searches, negative results, genealogy catalogs, contact details for the official Quanzhou 寻根 service, and actions for future researchers
+- `references/research-log.md`: dated searches, negative results, genealogy catalogs, contact details for the official Quanzhou 寻根 service, and unresolved evidence
 - `assets/shengshan-held-photo.webp`: original family-supplied photograph, formerly in 龚盛山’s possession (identities, date and location unknown)
 - `.nojekyll`: disables Jekyll processing
 - `.gitignore`: excludes a private local working folder
