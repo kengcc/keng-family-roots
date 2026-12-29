@@ -20,7 +20,7 @@
   {"id": "a42", "parent": "a4", "rank": "次", "name": "龚颂护", "nameUnclear": true, "linkUnclear": false, "notes": "下方有交叉记号，含义待考。"},
   {"id": "a43", "parent": "a4", "rank": "三", "name": "龚颂□", "nameUnclear": true, "linkUnclear": false, "notes": "×（含义待考）"},
   {"id": "a44", "parent": "a4", "rank": "四", "name": "龚颂楠", "nameUnclear": true, "linkUnclear": true, "notes": "（龚水状、水果、水金）附记辨读及关系待考。"},
-  {"id": "b11", "parent": "b1", "rank": "长", "name": "龚颂□", "nameUnclear": true, "linkUnclear": true, "notes": "红圈，红线连至「曾祖父」。该称谓由谁所写、指谁的曾祖父，待考。"},
+  {"id": "b11", "parent": "b1", "rank": "长", "name": "龚颂□", "nameUnclear": true, "linkUnclear": true, "notes": "红圈，红线连至「曾祖父」。该称谓由谁所写、指谁的曾祖父，待考。", "candidateReading": "龚顯峇", "researchNote": "Possible connection to Keng Ba Eng, unverified. 峇 can sound like Ba. The documented Hokkien reading of 顯 is hián, and Ba would come last in 龚顯峇. The romanized name Keng Ba Eng puts Ba before Eng. The family’s pronunciation and the person’s identity are unknown."},
   {"id": "b12", "parent": "b1", "rank": "次", "name": "龚颂冬", "nameUnclear": true, "linkUnclear": true, "notes": "（龚清□、路麻）附记辨读及关系待考。"},
   {"id": "b13", "parent": "b1", "rank": "三", "name": "龚颂地", "nameUnclear": true, "linkUnclear": false, "notes": "（在海外）三、四、五共用此附记。"},
   {"id": "b14", "parent": "b1", "rank": "四", "name": "龚颂生", "nameUnclear": true, "linkUnclear": false, "notes": "（在海外）三、四、五共用此附记。"},

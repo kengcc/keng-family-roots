@@ -104,7 +104,8 @@
 .tree-branches ul{list-style:none;margin:0;padding:0}
 .tree-branches li ul{margin-left:.35rem;padding-left:.65rem;border-left:1px solid var(--line)}
 .tree-branches li{margin:.25rem 0;overflow-wrap:anywhere}
-.tree-note{font-size:.8rem;color:var(--muted)}
+.tree-note{font-size:.8rem;color:var(--muted);margin:0 0 .2rem}
+.tree-candidate{margin:.25rem 0 0;font-size:.88rem}
 .tree-flag{display:inline-block;margin-left:.35rem;padding:0 .35rem;border-radius:4px;background:var(--red-soft);color:var(--red);font-size:.72rem}
 #digitized-tree details{margin-top:10px}
 #digitized-tree summary{cursor:pointer;color:var(--red);font-weight:700}
@@ -121,7 +122,7 @@
 @media(max-width:770px){.elder-tree-columns,.elder-surroundings{grid-template-columns:1fr}}
 @media print{.tree-branches{max-height:none;overflow:visible}#digitized-tree details{display:none}}
 </style>
-<script type="module" src="assets/elder-notes/family-tree.js"></script>
+<script type="module" src="assets/elder-notes/family-tree.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -183,8 +184,9 @@
         <section id="digitized-tree" aria-labelledby="digitized-tree-title">
           <h4 id="digitized-tree-title">Editable transcription <span class="subzh" lang="zh-Hans">可编辑抄本</span></h4>
           <div class="tree-branches" data-tree role="region" aria-label="Transcribed family branches" tabindex="0">
-            <p>View the <a href="assets/elder-notes/family-tree.json">chart data</a> if the interactive chart is unavailable.</p>
+            <p>View the <a href="assets/elder-notes/family-tree.json?v=2">chart data</a> if the interactive chart is unavailable.</p>
           </div>
+          <p class="small">Dictionary readings for the circled entry <a href="https://sutian.moe.edu.tw/und-hani/su/13275/" lang="zh-Hans">顯</a> and <a href="https://language.moe.gov.tw/001/Upload/files/site_content/M0001/mina/D/D005.pdf#page=2" lang="zh-Hans">峇</a>.</p>
           <details hidden>
             <summary>Edit an entry</summary>
             <p class="small">Edits are saved in this browser. Download your edited copy to share corrections.</p>

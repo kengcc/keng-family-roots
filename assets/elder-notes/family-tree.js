@@ -5,7 +5,7 @@ const form = chart.querySelector("form");
 const fields = form.elements;
 const feedback = chart.querySelector("[role=status]");
 const storageKey = "keng-elder-family-tree-v1";
-const source = new URL("family-tree.json", import.meta.url);
+const source = new URL("family-tree.json?v=2", import.meta.url);
 
 const response = await fetch(source);
 if (!response.ok) throw new Error("Could not load the family tree transcript.");
@@ -13,7 +13,15 @@ const transcript = await response.json();
 let people = transcript;
 try {
   const saved = JSON.parse(localStorage.getItem(storageKey));
-  if (Array.isArray(saved) && saved.length === transcript.length) people = saved;
+  if (Array.isArray(saved)) {
+    const savedById = new Map(saved.map((person) => [person.id, person]));
+    people = transcript.map((person) => ({
+      ...person,
+      ...savedById.get(person.id),
+      candidateReading: person.candidateReading,
+      researchNote: person.researchNote,
+    }));
+  }
 } catch {
   // The published transcription remains available when local storage is unavailable.
 }
@@ -45,6 +53,13 @@ function renderBranch(parent) {
       const note = element("div", person.notes, "tree-note");
       note.lang = "zh-Hans";
       item.append(note);
+    }
+    if (person.candidateReading) {
+      const reading = element("strong", person.candidateReading);
+      reading.lang = "zh-Hans";
+      const candidate = element("p", "Possible reading ", "tree-candidate");
+      candidate.append(reading);
+      item.append(candidate, element("p", person.researchNote, "tree-note"));
     }
     if (people.some((entry) => entry.parent === person.id)) item.append(renderBranch(person.id));
     list.append(item);
