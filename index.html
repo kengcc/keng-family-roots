@@ -94,7 +94,33 @@
 .artifact{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:26px;align-items:start}.artifact figure{margin:0}.artifact img{display:block;width:100%;height:auto;max-height:590px;object-fit:contain;object-position:center;background:#e8e1d4;border:1px solid var(--line);border-radius:5px}.artifact figcaption{font-size:.82rem;color:var(--muted);margin-top:9px}.artifact-copy h3{font-size:1.28rem}.artifact-copy .status{margin:0 6px 12px 0}@media(max-width:770px){.artifact{grid-template-columns:1fr;gap:16px}.artifact img{max-height:520px}}
 .contact-details{display:grid;grid-template-columns:86px minmax(0,1fr);gap:7px 15px;margin:15px 0 20px}.contact-details dt{font-weight:700;color:var(--muted)}.contact-details dd{margin:0;overflow-wrap:anywhere}.navlinks{gap:12px}.status{white-space:normal}@media(max-width:770px){.contact-details{grid-template-columns:1fr;gap:2px}.contact-details dd{margin-bottom:7px}}
 .elder-photo{margin:18px 0 0}.elder-photo img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:5px}.elder-photo figcaption{margin-top:7px;font-size:.82rem;color:var(--muted)}.elder-buildings{margin-top:30px}.elder-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.elder-gallery .elder-photo{margin-top:0}@media(max-width:770px){.elder-gallery{grid-template-columns:1fr}}
+@media(min-width:771px){.elder-note-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.elder-tree{margin-top:24px}
+.elder-tree-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.elder-tree-columns .elder-photo{margin:0}
+#digitized-tree h4{margin:0 0 8px;font-size:1rem}
+.tree-branches{max-height:29rem;overflow:auto;border:1px solid var(--line);border-radius:5px;padding:12px}
+.tree-branches ul{list-style:none;margin:0;padding:0}
+.tree-branches li ul{margin-left:.35rem;padding-left:.65rem;border-left:1px solid var(--line)}
+.tree-branches li{margin:.25rem 0;overflow-wrap:anywhere}
+.tree-note{font-size:.8rem;color:var(--muted)}
+.tree-flag{display:inline-block;margin-left:.35rem;padding:0 .35rem;border-radius:4px;background:var(--red-soft);color:var(--red);font-size:.72rem}
+#digitized-tree details{margin-top:10px}
+#digitized-tree summary{cursor:pointer;color:var(--red);font-weight:700}
+.tree-editor{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tree-editor label{display:grid;gap:3px;min-width:0;font-size:.85rem}
+.tree-editor :is(select,input,textarea,button){font:inherit}
+.tree-editor :is(select,input:not([type=checkbox]),textarea){min-width:0;width:100%;border:1px solid var(--muted);border-radius:4px;padding:5px;background:var(--white);color:var(--ink)}
+.tree-editor-note,.tree-actions,.tree-feedback{grid-column:1/-1}
+.tree-editor .tree-check{display:flex;align-items:center;gap:6px}
+.tree-actions{display:flex;flex-wrap:wrap;gap:6px}
+.tree-actions button{cursor:pointer;border:1px solid var(--green);border-radius:4px;padding:5px 9px;background:var(--white);color:var(--green)}
+.tree-actions button[type=submit]{background:var(--green);color:white}
+.tree-feedback{margin:0}
+@media(max-width:770px){.elder-tree-columns{grid-template-columns:1fr}}
+@media print{.tree-branches{max-height:none;overflow:visible}#digitized-tree details{display:none}}
 </style>
+<script type="module" src="assets/elder-notes/family-tree.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -115,7 +141,7 @@
       <h2>Notes from a family elder <span class="subzh" lang="zh-Hans">家族长辈手记</span></h2>
       <p>Handwritten notes, a family tree, and photographs shared by a Keng family elder.</p>
     </div>
-    <div class="grid">
+    <div class="grid elder-note-cards">
       <article class="card">
         <h3>Hometown address <span class="subzh" lang="zh-Hans">家乡住址</span></h3>
         <p class="address" lang="zh-Hans">中国福建省泉州市安溪县官桥镇燎原村</p>
@@ -135,15 +161,6 @@
         </figure>
       </article>
       <article class="card">
-        <span class="status open">Connection to 龚盛山 unverified</span>
-        <h3>Handwritten family tree <span class="subzh" lang="zh-Hans">手绘世系图</span></h3>
-        <p>Several entries are marked <span lang="zh-Hans">在海外</span> (overseas). A red annotation reads <span lang="zh-Hans">曾祖父</span> (great-grandfather). The identity and relationship of the person indicated still need confirmation. The chart has yet to be linked to <span lang="zh-Hans">龚盛山</span> or the <a href="#family">confirmed Malaysian lineage</a>. <a class="src" href="#r22">[22]</a></p>
-        <figure class="elder-photo">
-          <a href="assets/elder-notes/handwritten-family-tree.jpg"><img src="assets/elder-notes/handwritten-family-tree.jpg" width="1080" height="607" loading="lazy" decoding="async" alt="Handwritten Gong family tree with overseas annotations and a red great-grandfather annotation"></a>
-          <figcaption>Handwritten family tree (IMG_0273) · <a href="assets/elder-notes/handwritten-family-tree.jpg">Full-size photo</a></figcaption>
-        </figure>
-      </article>
-      <article class="card">
         <h3>Migration and family customs <span class="subzh" lang="zh-Hans">出洋与家族习俗</span></h3>
         <p>The elder describes late Qing hardship as the background to ancestors going overseas for work. The note gives 1894–1912 as historical context. <span lang="zh-Hans">龚盛山</span>’s departure date remains unknown. <a class="src" href="#r22">[22]</a></p>
         <p>In one family story, an ancestor was swept away by floodwater on the way back from delivering <span lang="zh-Hans">粽子</span> to a household in mourning. The elder connects this story to the family custom of foregoing the making and delivery of <span lang="zh-Hans">粽子</span>. Another note recalls a former custom against marrying into a neighboring <span lang="zh-Hans">王</span> family and mentions some marriages after 1980. <a class="src" href="#r22">[22]</a></p>
@@ -153,6 +170,41 @@
         </figure>
       </article>
     </div>
+    <article class="card elder-tree" id="family-tree-transcription">
+      <span class="status open">Connection to 龚盛山 unverified</span>
+      <h3>Elder’s family tree <span class="subzh" lang="zh-Hans">长辈手绘世系图</span></h3>
+      <p>This working transcription follows the handwritten branches and sibling labels. <strong>□</strong> marks an unreadable character. Tentative readings, unclear links, and handwritten notes are marked in the chart. The repeated character transcribed as <span lang="zh-Hans">颂</span> is provisional. The red <span lang="zh-Hans">曾祖父</span> (great-grandfather) annotation is preserved. Whose great-grandfather it refers to remains uncertain. <a class="src" href="#r22">[22]</a></p>
+      <div class="elder-tree-columns">
+        <figure class="elder-photo">
+          <a href="assets/elder-notes/handwritten-family-tree.jpg"><img src="assets/elder-notes/handwritten-family-tree.jpg" width="1080" height="607" loading="lazy" decoding="async" alt="Handwritten Gong family tree with overseas annotations and a red great-grandfather annotation"></a>
+          <figcaption>Original handwritten tree (IMG_0273) · <a href="assets/elder-notes/handwritten-family-tree.jpg">Full-size scan</a></figcaption>
+        </figure>
+        <section id="digitized-tree" aria-labelledby="digitized-tree-title">
+          <h4 id="digitized-tree-title">Editable transcription <span class="subzh" lang="zh-Hans">可编辑抄本</span></h4>
+          <div class="tree-branches" data-tree role="region" aria-label="Transcribed family branches" tabindex="0">
+            <p>View the <a href="assets/elder-notes/family-tree.json">chart data</a> if the interactive chart is unavailable.</p>
+          </div>
+          <details hidden>
+            <summary>Edit an entry</summary>
+            <p class="small">Edits are saved in this browser. Download your edited copy to share corrections.</p>
+            <form class="tree-editor">
+              <label>Entry <select name="person"></select></label>
+              <label>Name <input name="name" required></label>
+              <label>Sibling label <input name="rank" placeholder="长、次、三…"></label>
+              <label>Parent shown in chart <select name="parent"></select></label>
+              <label class="tree-editor-note">Annotation <textarea name="notes" rows="3"></textarea></label>
+              <label class="tree-check"><input type="checkbox" name="nameUnclear"> Name unclear</label>
+              <label class="tree-check"><input type="checkbox" name="linkUnclear"> Relationship unclear</label>
+              <div class="tree-actions">
+                <button type="submit">Save edit</button>
+                <button type="button" data-export>Download chart data</button>
+              </div>
+              <p class="tree-feedback small" role="status"></p>
+            </form>
+          </details>
+        </section>
+      </div>
+    </article>
     <section class="elder-buildings" aria-labelledby="elder-buildings-title">
   <h3 id="elder-buildings-title">Building photographs <span class="subzh" lang="zh-Hans">老屋照片</span></h3>
   <p>The family elder shared these three views with the notes. The building’s name, location, and relationship to the family are unverified.</p>
