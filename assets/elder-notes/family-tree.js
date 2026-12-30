@@ -5,7 +5,7 @@ const form = chart.querySelector("form");
 const fields = form.elements;
 const feedback = chart.querySelector("[role=status]");
 const storageKey = "keng-elder-family-tree-v1";
-const source = new URL("family-tree.json?v=2", import.meta.url);
+const source = new URL("family-tree.json?v=3", import.meta.url);
 
 const response = await fetch(source);
 if (!response.ok) throw new Error("Could not load the family tree transcript.");

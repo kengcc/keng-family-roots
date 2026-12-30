@@ -2,7 +2,7 @@
 
 A living family research archive preserving our Keng (龚) family’s confirmed Malaysian lineage, research sources, search history, and unresolved questions so future generations can continue tracing our roots toward Anxi (安溪), Fujian, China. English (US) is the default; Chinese names, place names, titles and inscriptions remain in Chinese for accuracy.
 
-**Confirmed family lineage (已确认世系):** 龚盛山 (first-generation immigrant to Malaysia) → Keng Ba Eng → 龚明金 → 龚自展. Confirmed by the family on December 27, 2026.
+**Confirmed family lineage (已确认世系):** 龚盛山 (first-generation immigrant to Malaysia) → 龚峇寅 (Keng Ba Eng) → 龚明金 → 龚自展. The family confirmed the four-generation sequence on December 27, 2026 and later supplied Keng Ba Eng’s Chinese name.
 
 **Family oral history (长辈口述):** Family elders mentioned 安溪 and a place name sounding like 五里埔 (possibly 五里坡 or similar). Their recollection is confirmed as family testimony, not as a verified ancestral location.
 

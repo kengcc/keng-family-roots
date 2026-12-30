@@ -1,10 +1,10 @@
 # Evidence register · 参考资料
 
-Last reviewed: December 27, 2026.
+Historical sources last reviewed December 27, 2026.
 
 ## Research sources
 
-**Confirmed family lineage:** 龚盛山 → Keng Ba Eng → 龚明金 → 龚自展, confirmed by the family on December 27, 2026. The family also confirmed that the historical photograph [12] was in 龚盛山’s possession; the people, location, date and their relationship to the family remain unverified. All other ancestral leads and sources are unverified as evidence of our family's Chinese ancestry. Historical descriptions of other Gong lineages are not a verified pedigree for this family.
+**Confirmed family lineage:** 龚盛山 → 龚峇寅 (Keng Ba Eng) → 龚明金 → 龚自展, confirmed by the family on December 27, 2026. The family later supplied Keng Ba Eng’s Chinese name, 龚峇寅 [23]. The family also confirmed that the historical photograph [12] was in 龚盛山’s possession; the people, location, date and their relationship to the family remain unverified. All other ancestral leads and sources are unverified as evidence of our family's Chinese ancestry. Historical descriptions of other Gong lineages are not a verified pedigree for this family.
 
 | ID | Reference | Type and scope |
 | --- | --- | --- |
@@ -29,6 +29,8 @@ Last reviewed: December 27, 2026.
 | 19 | [南洋华裔族群寻根谒祖综合服务平台首次“实战”传捷报](https://news.ijjnews.com/system/2021/05/08/030060070.shtml) | 泉州晚报, May 8, 2021; case of Malaysian descendant tracing family village to 安溪蓬莱镇吾邦村 through local genealogy and tomb inscription. |
 | 20 | [五里埔王氏史志（略）](https://jiapulib.com/jiapu/46694) | 1998 genealogy catalog for a different surname; corroborates the association of 五里埔 with present-day 恒美村, not a Gong pedigree. |
 | 21 | [泉州图书馆 · 族谱馆藏目录](https://www.mnwhstq.com/was5/web/search?channelid=208920&page=42) | Catalog entries for 沙堤龚氏族谱 (1936, K820.9/Gong.2) and 晋江龚氏家谱 (1944, K820.9/Gong.3). Request availability directly from the library; contents not reviewed. |
+| 22 | [Research photo collection](https://roots.kengsengchoo.com/#elder-notes), IMG_0273–IMG_0283 | Eleven scans and photographs. Possible sources include relatives, other elders, or online material. The authorship, source of each item, and any relationship to the direct family remain unverified. |
+| 23 | Family confirmation of Keng Ba Eng’s Chinese name | The family identifies the second-generation ancestor Keng Ba Eng as 龚峇寅. |
 
 Saved research PDFs reviewed (original files remain private because redistribution rights have not been established):
 - 燎原龚氏宗祠-泉州文史资料全文库-数字资源-闽南文化生态保护区.pdf
@@ -46,7 +48,7 @@ Earlier saved screenshots of a Google AI Overview on 高湖龚氏 and a suggeste
 | Claim | Current status | Supporting information | Next verification |
 | --- | --- | --- | --- |
 | 龚盛山 was the first-generation immigrant to Malaysia | Confirmed by family | Dec. 27 family confirmation [8] | Document immigration period, hometown, and original records. |
-| Keng Ba Eng was the second generation | Confirmed by family | Dec. 27 family confirmation [8] | Recover exact Chinese characters; preserve family records. |
+| 龚峇寅 (Keng Ba Eng) was the second generation | Confirmed by family | Dec. 27 lineage confirmation [8] and later confirmation of the Chinese name [23] | Preserve family records. |
 | 龚明金 was the third generation | Confirmed by family | Dec. 27 family confirmation [8] | Preserve relevant family records. |
 | 龚自展 was the fourth generation | Confirmed by family | Dec. 27 family confirmation [8] | Preserve relevant family records. |
 | Photograph was previously in 龚盛山’s possession | Confirmed by family | Family confirmation [12] | Preserve original; record provenance and inspect the reverse side. |

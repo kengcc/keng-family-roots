@@ -2,6 +2,11 @@
 
 Purpose: preserve the trail of evidence and unanswered questions for future generations. For complete source titles and links, see [the evidence register](README.md). Reference numbers refer to that register.
 
+## Family name and collection provenance
+
+- The family confirmed that Keng Ba Eng’s Chinese name is 龚峇寅 [23].
+- The origins of the eleven images in the research collection remain unverified [22]. The circled person in the handwritten genealogy chart remains unidentified.
+
 ## December 27, 2026 — Online research
 
 ### Starting evidence
@@ -39,6 +44,5 @@ Purpose: preserve the trail of evidence and unanswered questions for future gene
 ### Unresolved evidence
 
 - 龚盛山’s birth and migration dates, Chinese hometown, and Chinese family branch.
-- Keng Ba Eng’s exact Chinese name.
 - Reported tomb inscription and the identity, place, and date of the family photograph.
 - The relationship between 龚廷凯 and 龚用昭 accounts; full texts of relevant genealogy records not reviewed.
